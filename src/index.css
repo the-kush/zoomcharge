@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-gray-950 text-white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #06b6d4;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-track {
+  background: #111;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+section {
+  scroll-margin-top: 100px; /* For better anchor positioning */
+}
+
